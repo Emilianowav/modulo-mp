@@ -1,0 +1,10 @@
+{
+  "name": "@mp-module/frontend",
+  "version": "1.0.0",
+  "description": "Componentes React/Next.js para integración de Mercado Pago",
+  "main": "index.js",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "next": ">=14.0.0"
+  }
+}
